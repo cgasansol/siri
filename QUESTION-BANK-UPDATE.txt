@@ -1,0 +1,5 @@
+Question reserve update
+
+Added additional non-repeating questions to each section (General Science, Mathematics, Reasoning and General Awareness). The existing Local Storage history is preserved. The portal checks for a complete fresh set before opening the selfie camera, so the candidate is not asked to capture a photo when the bank is exhausted.
+
+The service-worker cache is upgraded to glsp-pwa-v2. After uploading the updated package, open the site once online and reload. If an already-installed Chrome app continues showing old content, close it fully and reopen after the service-worker update.
